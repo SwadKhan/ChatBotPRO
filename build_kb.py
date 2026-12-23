@@ -1,9 +1,10 @@
 import os
 import glob
+import cv2
 from langchain_community.document_loaders import PyPDFLoader
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_community.embeddings.fastembed import FastEmbedEmbeddings
-from langchain_community.vectorstores import Chroma
+from langchain_chroma import Chroma
 from langchain_core.documents import Document
 import pytesseract
 from PIL import Image
@@ -177,7 +178,6 @@ def build_vector_db():
         persist_directory=CHROMA_DIR
     )
 
-    vectordb.persist()
     print("\nVector DB created successfully!")
 
 

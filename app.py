@@ -3,7 +3,7 @@ import os
 import time  # Add time import for latency measurement
 from rag_chatbot import ask, general_ask, vectordb  # Import ask and general_ask functions and vectordb
 from langchain_core.documents import Document
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 import pytesseract
 from PIL import Image
 import tempfile
